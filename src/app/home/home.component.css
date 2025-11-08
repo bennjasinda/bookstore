@@ -1,0 +1,105 @@
+/* Style général avec taille plus courte */
+.center-flex {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background-color: #f9f9f9;
+    padding: 10px; /* Réduction du padding */
+    height: 60vh; /* Hauteur réduite */
+  }
+  
+  .center-block {
+    margin-bottom: 20px;
+  }
+  
+  .center-block h1 {
+    font-size: 2.5rem; /* Taille légèrement réduite */
+    color: #333;
+    margin-bottom: 15px;
+  }
+  
+  .center-block .register-message {
+    font-size: 1rem; /* Taille réduite pour le texte */
+    color: #555;
+  }
+  
+  .center-block .login-link {
+    color: #007bff;
+    text-decoration: none;
+    font-weight: bold;
+    margin-left: 5px;
+  }
+  
+  .center-block .login-link:hover {
+    text-decoration: underline;
+  }
+  
+  /* Carrousel */
+  .carousel {
+    width: 100%;
+    overflow: hidden; 
+    position: relative;
+    max-width: 600px; /* Taille réduite du carrousel */
+    margin-top: 20px;
+  }
+  
+  .carousel-track {
+    display: flex;
+    animation: scroll 8s linear infinite; 
+  }
+  
+  .product-image {
+    width: 150px; /* Taille réduite de l'image */
+    height: 225px; /* Taille réduite de l'image */
+    margin-right: 10px;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  }
+/* Conteneur général du carrousel */
+/* Conteneur général du carrousel */
+.carousel {
+    width: 100%; /* Largeur complète */
+    overflow: hidden; /* Masquer les images en dehors du cadre */
+    position: relative;
+    max-width: 800px; /* Taille maximale du carrousel */
+    margin: auto;
+    background-color: #f5f5f5;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  }
+  
+  /* Piste des images */
+  .carousel-track {
+    display: flex;
+    animation: scroll 12s linear infinite; /* Animation continue */
+  }
+  
+  /* Style des images */
+  .product-image {
+    width: 200px; /* Largeur d'une image */
+    height: 300px; /* Hauteur d'une image */
+    margin-right: 10px;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  }
+  
+  /* Animation CSS */
+  @keyframes scroll {
+    0% {
+      transform: translateX(0); /* Départ */
+    }
+    100% {
+      transform: translateX(-50%); /* Fin : déplacer toute la piste pour montrer la première image du duplicat */
+    }
+  }
+  
+  /* Répéter les images pour créer une boucle fluide */
+  .carousel-track {
+    display: flex;
+    width: calc(200px * 6); /* Ajuster en fonction du nombre d'images visibles + duplication */
+  }
+  

@@ -1,0 +1,60 @@
+<div class="container">
+  <div *ngIf="isLoading">
+    <p>Chargement des données...</p>
+  </div>
+
+  <div *ngIf="!isLoading && errorMessage">
+    <p class="error"></p>
+  </div>
+
+  <div>
+    <h1>Profil de l'utilisateur</h1>
+    <p><strong>Nom :</strong> {{user.name}}</p>
+    <p><strong>Email :</strong> {{user.email}}</p>
+
+    <!-- Boutons alignés -->
+    <div style="display: flex; flex-direction: row; gap: 10px; justify-content: center; margin: 20px;">
+      <button id="boto">Modify</button>
+      <button class="ha" (click)="delete()">Delete</button>
+      <button routerLink="/login">Logout</button>
+    </div>
+  </div>
+</div>
+
+<div class="login-container" id="log">
+  <mat-card>
+    <mat-card-title>Modify</mat-card-title>
+    <mat-card-content>
+      <form [formGroup]="modifyForm" (ngSubmit)="modify()">
+        <!-- Username Field -->
+        <p>
+          <mat-form-field class="form-field">
+            <mat-icon matPrefix>person</mat-icon>
+            <input type="text" matInput placeholder="Username" formControlName="name">
+          </mat-form-field>
+        </p>
+
+        <!-- Email Field -->
+        <p>
+          <mat-form-field class="form-field">
+            <mat-icon matPrefix>mail</mat-icon>
+            <input type="email" matInput placeholder="Email" formControlName="email">
+          </mat-form-field>
+        </p>
+
+        <!-- Password Field -->
+        <p>
+          <mat-form-field class="form-field">
+            <mat-icon matPrefix>lock</mat-icon>
+            <input type="password" matInput placeholder="Password" formControlName="password">
+          </mat-form-field>
+        </p>
+
+        <div class="button" style="display: flex; justify-content: space-between; margin-top: 20px;">
+          <button type="submit" mat-button class="submit-button" id="ih">Modify</button>
+          <button type="reset" id="back">Back</button>
+        </div>
+      </form>
+    </mat-card-content>
+  </mat-card>
+</div>

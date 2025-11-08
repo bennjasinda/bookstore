@@ -1,0 +1,180 @@
+/* Container for the profile page */
+.container {
+  max-width: 600px;
+  width: 500px;
+  margin: 20px auto;
+  margin-bottom: 0;
+  padding: 20px;
+  padding-bottom: 10px;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Title styling */
+h1 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: black;
+  text-align: center;
+}
+
+/* General styling for profile text */
+p {
+  font-size: 20px;
+  margin-bottom: 10px;
+  color: #555;
+}
+
+/* Styling for labels */
+strong {
+  color: #333;
+}
+
+/* Error message styling */
+.error {
+  color: red;
+  text-align: center;
+  font-size: 16px;
+  margin-top: 20px;
+}
+
+/* Loading text styling */
+p.loading {
+  text-align: center;
+  font-size: 18px;
+  color: #007bff;
+}
+
+/* Button styling */
+button {
+  display: block;
+  width: 30%;
+  padding: 10px;
+  margin-top: 20px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+/* Hover effect for the button */
+button:hover {
+  background-color: #0056b3;
+}
+
+.login-container {
+  
+  position: absolute;
+  width: 500px;
+  margin-top: -90px;
+  margin-left:35% ;
+  margin-bottom: 0;
+  }
+  
+  mat-card {
+    width: 100%;
+    padding: 20px;
+  }
+  
+  mat-card-title {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  
+  .form-field {
+    width: 100%;
+  }
+  
+  mat-icon {
+    color: gray; /* Change la couleur de l'icône */
+  }
+  
+  .error {
+    color: white;
+    background-color: red;
+    padding: 10px;
+    margin-top: 10px;
+    text-align: center;
+  }
+  
+  .button1 {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 20px;
+  }
+  
+  .submit-button {
+    background-color: #4caf50; /* Green */
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    width: 100%;
+    text-transform: uppercase;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .submit-button:hover {
+    background-color: #45a049; /* Change on hover */
+  }
+  
+  .submit-button:focus {
+    outline: none; /* Remove outline on focus */
+  }
+  .social-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+  }
+  
+  .social-button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  
+  .social-button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  }
+  
+  .google-button {
+    background-color: #db4437;
+  }
+  
+  .google-button:hover {
+    background-color: #c53929;
+  }
+  
+  .facebook-button {
+    background-color: #3b5998;
+  }
+  
+  .facebook-button:hover {
+    background-color: #2d4373;
+  }
+  
+  .github-button {
+    background-color: #333;
+  }
+  
+  .github-button:hover {
+    background-color: #24292e;
+  }
+  .ha{
+    margin-left: 20px;
+  }
+  .hide{
+    display: none;
+  }

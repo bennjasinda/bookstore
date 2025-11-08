@@ -1,0 +1,31 @@
+<div class="conteneur" style="margin-left: 0;">
+  <nav>
+    <ul>
+      <li><a routerLink="/">Home</a></li>
+      <li><a routerLink="/login">Login</a></li>
+      <li><a routerLink="/register">Register</a></li>
+      <li><a routerLink="/contact">Contact</a></li>
+      <li><a routerLink="/product">Product</a></li>
+      <li><a routerLink="/cart">Cart</a></li>
+      <li><a routerLink="/checkout">Checkout</a></li>
+      <li><a routerLink="/about">About</a></li>
+      <li><a routerLink="/user-profile">User Profile</a></li>
+    </ul>
+  </nav>
+
+  <router-outlet></router-outlet>
+
+  <!-- Début du footer -->
+   <br><br>
+  <footer class="footer">
+    <div class="footer-content">
+        <p>&copy; 2024 Book Story. Tous droits réservés.</p>
+        <ul class="footer-links">
+            <li><a routerLink="/privacy-policy">Politique de confidentialité</a></li>
+            <li><a routerLink="/terms-of-service">Conditions d'utilisation</a></li>
+            <li><a routerLink="/contact">Contactez-nous</a></li>
+        </ul>
+    </div>
+</footer>
+  <!-- Fin du footer -->
+</div>

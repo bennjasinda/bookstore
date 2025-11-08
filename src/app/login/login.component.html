@@ -1,0 +1,32 @@
+<div class="login-container">
+  <mat-card>
+    <mat-card-title>Login</mat-card-title>
+    <mat-card-content>
+      <form [formGroup]="loginForm" (ngSubmit)="onSubmit()">
+        <p>
+          <mat-form-field class="form-field">
+            <mat-icon matPrefix>mail</mat-icon>
+            <input type="email" matInput placeholder="Email" formControlName="email">
+          </mat-form-field>
+        </p>
+        <p>
+          <mat-form-field class="form-field">
+            <mat-icon matPrefix>lock</mat-icon>
+            <input type="password" matInput placeholder="Password" formControlName="password">
+          </mat-form-field>
+        </p>
+
+        <p *ngIf="error" class="error">{{ error }}</p>
+        <p *ngIf="success" class="success">{{ success }}</p>
+
+        <div class="button">
+          <button type="submit" mat-button class="submit-button">Login</button>
+        </div>
+      </form>
+
+      <!-- Social Login Buttons -->
+      <div class="social-buttons">
+        <div class="social-button google-button" (click)="loginWithGoogle()">Google</div>
+        <div class="social-button facebook-button" (click)="loginWithFacebook()">Facebook</div>
+        <div class="social-button github-button" (click)="loginWithGitHub()">GitHub</div>
+      </div>

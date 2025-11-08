@@ -1,0 +1,16 @@
+<div class="filter-container">
+  <label for="category-select" style="color: aliceblue;">Filtrer par catégorie :</label>
+  <select id="category-select" [(ngModel)]="selectedCategory">
+    <option *ngFor="let category of categories" [value]="category">{{ category }}</option>
+  </select>
+</div>
+
+<div class="container">
+  <div *ngFor="let book of getFilteredProducts()" class="product-card">
+    <img [src]="book.imageUrl" alt="{{ book.title }}" class="book-image" />
+    <h3>{{ book.title }}</h3>
+    <p>{{ book.author }}</p>
+    <p>Prix: {{ book.price }} DT</p>
+    <button (click)="addToCart(book)">Ajouter au panier</button>
+  </div>
+</div>

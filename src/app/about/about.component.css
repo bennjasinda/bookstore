@@ -1,0 +1,133 @@
+/* General Styles */
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    color: #333;
+    background-color: #f4f4f9;
+  }
+  
+  .about-container {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 1rem;
+    background: #ffffff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  
+  /* Header Section */
+  .about-header {
+    text-align: center;
+    padding: 2rem;
+    background: linear-gradient(to right, #ff7e5f, #feb47b);
+    color: #fff;
+  }
+  
+  .about-header h1 {
+    font-size: 2.5rem;
+    margin: 0.5rem 0;
+  }
+  
+  .about-header p {
+    font-size: 1.2rem;
+    margin: 0;
+  }
+  
+  /* Content Section */
+  .about-content {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    padding: 2rem;
+  }
+  
+  .about-section {
+    flex: 1 1 50%;
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+  }
+  
+  .about-image {
+    max-width: 200px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  }
+  
+  .about-section p {
+    flex: 1;
+    font-size: 1rem;
+    line-height: 1.8;
+    color: #555;
+  }
+  
+  /* Values Section */
+  .about-values {
+    flex: 1 1 50%;
+  }
+  
+  .about-values h2 {
+    font-size: 1.8rem;
+    color: #ff7e5f;
+    margin-bottom: 1rem;
+  }
+  
+  .about-values ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .about-values li {
+    font-size: 1.1rem;
+    padding: 0.5rem 0;
+    color: #555;
+    border-bottom: 1px solid #eee;
+  }
+  
+  .about-values li:last-child {
+    border-bottom: none;
+  }
+  
+  /* Responsive Design */
+  @media screen and (max-width: 768px) {
+    .about-content {
+      flex-direction: column;
+    }
+  
+    .about-section,
+    .about-values {
+      flex: 1 1 100%;
+    }
+  }
+  .about-footer {
+    background-color: #f8f9fa; /* Couleur de fond douce */
+    padding: 20px; /* Espacement intérieur */
+    text-align: center; /* Centrer le texte */
+    border-top: 1px solid #e9ecef; /* Bordure supérieure */
+}
+
+.about-footer p {
+    font-size: 18px; /* Taille de la police */
+    color: #343a40; /* Couleur du texte */
+    margin-bottom: 15px; /* Espacement en bas du paragraphe */
+}
+
+.contact-button {
+    background-color: #007bff; /* Couleur de fond du bouton */
+    color: white; /* Couleur du texte du bouton */
+    border: none; /* Pas de bordure */
+    border-radius: 5px; /* Coins arrondis */
+    padding: 10px 20px; /* Espacement intérieur du bouton */
+    font-size: 16px; /* Taille de la police du bouton */
+    cursor: pointer; /* Curseur en forme de main au survol */
+    transition: background-color 0.3s ease; /* Transition douce pour le changement de couleur */
+}
+
+.contact-button:hover {
+    background-color: #0056b3; /* Couleur au survol */
+}
+  

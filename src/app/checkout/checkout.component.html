@@ -1,0 +1,51 @@
+<div class="login-container">
+  <mat-card>
+    <mat-card-title>Checkout</mat-card-title>
+    <mat-card-content>
+      <form [formGroup]="checkoutForm" (ngSubmit)="submit()">
+        <!-- Name Field -->
+        <p>
+          <mat-form-field class="form-field">
+            <mat-icon matPrefix>person</mat-icon> <!-- Icon for Name -->
+            <input type="text" matInput placeholder="Your Name" formControlName="name" required>
+          </mat-form-field>
+        </p>
+
+        <!-- Email Field -->
+        <p>
+          <mat-form-field class="form-field">
+            <mat-icon matPrefix>mail</mat-icon> <!-- Icon for Email -->
+            <input type="email" matInput placeholder="Your Email" formControlName="email" required>
+          </mat-form-field>
+        </p>
+
+        <!-- Address Field -->
+        <p>
+          <mat-form-field class="form-field">
+            <mat-icon matPrefix>home</mat-icon> <!-- Icon for Address -->
+            <textarea matInput placeholder="Your Address" formControlName="address" required></textarea>
+          </mat-form-field>
+        </p>
+
+        <!-- Card Number Field (New) -->
+        <p>
+          <mat-form-field class="form-field">
+            <mat-icon matPrefix>credit_card</mat-icon> <!-- Icon for Card Number -->
+            <input type="text" matInput placeholder="Card Number" formControlName="cardNumber" required>
+          </mat-form-field>
+        </p>
+
+        <!-- Error message -->
+        <p *ngIf="error" class="error">{{ error }}</p>
+
+        <!-- Success message -->
+        <p *ngIf="successMessage" class="success">{{ successMessage }}</p>
+
+        <!-- Submit Button -->
+        <div class="button">
+          <button type="submit" mat-button class="submit-button" [disabled]="checkoutForm.invalid">Submit Order</button>
+        </div>
+      </form>
+    </mat-card-content>
+  </mat-card>
+</div>

@@ -1,0 +1,64 @@
+<div class="login-container">
+  <mat-card>
+    <mat-card-title>Contact Us</mat-card-title>
+    <mat-card-content>
+      <!-- Contact Form -->
+      <form [formGroup]="contactForm" (ngSubmit)="submitContact()">
+        <!-- Name Field -->
+        <mat-form-field class="form-field">
+          <mat-icon matPrefix>person</mat-icon>
+          <input
+            type="text"
+            matInput
+            placeholder="Your Name"
+            formControlName="name"
+            required
+          />
+        </mat-form-field>
+
+        <!-- Email Field -->
+        <mat-form-field class="form-field">
+          <mat-icon matPrefix>mail</mat-icon>
+          <input
+            type="email"
+            matInput
+            placeholder="Your Email"
+            formControlName="email"
+            required
+          />
+        </mat-form-field>
+
+        <!-- Message Field -->
+        <mat-form-field class="form-field">
+          <mat-icon matPrefix>message</mat-icon>
+          <textarea
+            matInput
+            placeholder="Your Message"
+            formControlName="message"
+            required
+          ></textarea>
+        </mat-form-field>
+
+        <!-- Error Message -->
+        <p *ngIf="error" class="error">{{ error }}</p>
+
+        <!-- Success Message -->
+        <p *ngIf="success" class="success">{{ success }}</p>
+
+        <!-- Submit Button -->
+        <div class="button">
+          <button
+            type="submit"
+            mat-button
+            class="submit-button"
+            [disabled]="contactForm.invalid"
+          >
+            Send Message
+          </button>
+        </div>
+      </form>
+
+
+    </mat-card-content>
+  </mat-card>
+</div>

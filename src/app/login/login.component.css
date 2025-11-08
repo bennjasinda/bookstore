@@ -1,0 +1,113 @@
+.login-container {
+  display: flex;
+  justify-content: center; /* Center horizontally */
+  align-items: flex-start; /* Align items to the top */
+  padding-top: 20px; /* Add some padding from the top */
+  }
+  
+  mat-card {
+    width: 100%;
+    max-width: 500px; /* Limite la largeur du formulaire */
+    padding: 20px;
+  }
+  
+  mat-card-title {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  
+  .form-field {
+    width: 100%;
+  }
+  
+  mat-icon {
+    color: gray; /* Change la couleur de l'icône */
+  }
+  
+  .error {
+    color: white;
+    background-color: red;
+    padding: 10px;
+    margin-top: 10px;
+    text-align: center;
+  }
+  .success {
+    color: white;
+    background-color: rgb(0, 255, 76);
+    padding: 10px;
+    margin-top: 10px;
+    text-align: center;
+  }
+  
+  .button {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 20px;
+  }
+  
+  .submit-button {
+    background-color: #4caf50; /* Vert */
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    width: 100%;
+    text-transform: uppercase;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .submit-button:hover {
+    background-color: #45a049; /* Changer la couleur au survol */
+  }
+  
+  .submit-button:focus {
+    outline: none; /* Enlever le contour lors du focus */
+  }
+  .social-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+  }
+  
+  .social-button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  
+  .social-button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  }
+  
+  .google-button {
+    background-color: #db4437;
+  }
+  
+  .google-button:hover {
+    background-color: #c53929;
+  }
+  
+  .facebook-button {
+    background-color: #3b5998;
+  }
+  
+  .facebook-button:hover {
+    background-color: #2d4373;
+  }
+  
+  .github-button {
+    background-color: #333;
+  }
+  
+  .github-button:hover {
+    background-color: #24292e;
+  }
+  

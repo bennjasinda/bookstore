@@ -1,0 +1,71 @@
+{
+  "Users": [
+    {
+      "id": "2",
+      "name": "Sami",
+      "email": "Sami@gmail.com",
+      "password": "123kl567",
+      "confirmPassword": "123kl4567"
+    },
+    {
+      "id": 3,
+      "name": "sinda",
+      "email": "sinda@gmail.com",
+      "password": "78945612"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "1",
+      "name": "sinda",
+      "email": "sinda@gmail.com",
+      "message": "i love book"
+    },
+    {
+      "id": "1",
+      "name": "sinda",
+      "email": "sinda@gmail.com",
+      "message": "i love book"
+    }
+  ],
+  "orders": [
+    {
+      "id": "cf96",
+      "name": "Nourana",
+      "email": "Nourana@gmail.com",
+      "address": "kélibia",
+      "cardNumber": "1234567891478565",
+      "items": [
+        {
+          "id": 1,
+          "name": "The Great Gatsby",
+          "price": 10.99,
+          "quantity": 2,
+          "imageUrl": "assets/images/gatsby.jpg",
+          "author": "F. Scott Fitzgerald",
+          "category": "Fiction"
+        }
+      ],
+      "total": 21.98
+    },
+    {
+      "id": "0748",
+      "name": "Nourana",
+      "email": "Nourana@gmail.com",
+      "address": "kélibia",
+      "cardNumber": "1478953697845879",
+      "items": [
+        {
+          "id": 2,
+          "name": "1984",
+          "price": 8.99,
+          "quantity": 1,
+          "imageUrl": "assets/images/1984.jpg",
+          "author": "George Orwell",
+          "category": "Fiction"
+        }
+      ],
+      "total": 8.99
+    }
+  ]
+}
